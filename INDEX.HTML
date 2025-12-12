@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Free Editable Site</title>
+  <meta name="description" content="Simple editable site template" />
+
+  <style>
+    :root{
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --accent: #0ea5a4;
+      --text: #0f172a;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+    header{background:linear-gradient(90deg, rgba(14,165,164,0.12), transparent);padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:12px;text-decoration:none;color:var(--text);opacity:0.8}
+    .hero{padding:48px 20px;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:20px}
+    .hero-inner{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+    .hero .title{font-size:clamp(20px,4vw,34px);margin:0}
+    .hero p{margin:0;color:#334155}
+    .btn{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;display:inline-block}
+    .grid{max-width:1100px;margin:20px auto;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    footer{padding:20px;text-align:center;color:#475569;font-size:14px}
+    /* small editor hint */
+    .edit-note{font-size:12px;color:#475569;margin-top:8px}
+    /* mobile nav */
+    @media(min-width:880px){ .hero{grid-template-columns:1fr 380px} }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo" contenteditable="false">MG</div>
+    <div>
+      <div style="font-weight:700">MySite</div>
+      <div style="font-size:13px;color:#475569">Your tagline here</div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div>
+    <h1 class="title" contenteditable="true">તમારી નવી સાઇટ — તુ જે બદલવા માગે તેનું બધું edit કરી શકે છે</h1>
+    <p contenteditable="true">આ એક simple, fast અને editable template છે — દબાવો અને લખો. અહીં તું પોતાની માહિતી, ફોટા અને સેવાઓ ઉમેરશો.</p>
+
+    <div style="margin-top:16px">
+      <a class="btn" href="#contact">Get in touch</a>
+      <span class="edit-note">(સોર્સ એડિટ કરવા માટે GitHub અથવા VS Code ઉપયોગ કરો — નીચે સ્ટેપ છે)</span>
+    </div>
+  </div>
+
+  <div class="card hero-card">
+    <h3 contenteditable="true">What I do</h3>
+    <p contenteditable="true">અમારો સર્વિસ વિસ્તાર અહીં લખો — web design, video editing, store વગેરે.</p>
+    <hr style="margin:12px 0">
+    <div style="display:grid;gap:8px">
+      <div contenteditable="true">• Custom websites</div>
+      <div contenteditable="true">• Social media reels</div>
+      <div contenteditable="true">• Local hosting setup</div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="grid">
+  <div class="card">
+    <h4 contenteditable="true">About me</h4>
+    <p contenteditable="true">તમારી સંક્ષિપ્ત માહિતી અહીં લખો. ઉદાહરણ: "I’m Viraj — I make videos & websites".</p>
+  </div>
+
+  <div class="card">
+    <h4 contenteditable="true">Gallery / Works</h4>
+    <p contenteditable="true">Images આપે ત્યાં paste/replace કરી શકો છો. Example below:</p>
+    <div style="height:140px;background:#f1f5f9;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#94a3b8">Add images here</div>
+  </div>
+
+  <div class="card">
+    <h4 contenteditable="true">Contact</h4>
+    <p contenteditable="true">Phone: 8320xxxxxx<br/>Email: you@example.com</p>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> MySite — Built & editable. <span class="edit-note">To permanently change text, edit this file (index.html).</span>
+</footer>
+
+<script>
+  // small helper
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // make editable elements persistent in local browser (optional)
+  // This will save simple text edits in localStorage so when you refresh, your edits stay (only for your browser).
+  const editable = document.querySelectorAll('[contenteditable="true"]');
+  editable.forEach((el, idx) => {
+    const key = 'editable_'+idx;
+    if (localStorage.getItem(key)) el.innerHTML = localStorage.getItem(key);
+    el.addEventListener('input', ()=> localStorage.setItem(key, el.innerHTML));
+  });
+</script>
+
+</body>
+</html>
