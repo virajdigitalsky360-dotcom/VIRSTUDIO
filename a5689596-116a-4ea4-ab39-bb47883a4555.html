@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Professional Video Editor Portfolio</title>
+    <meta name="description" content="Professional video editing services for commercials, documentaries, corporate videos, and creative projects. Expert in Adobe Premiere Pro, After Effects, and DaVinci Resolve.">
+    <meta name="keywords" content="video editor, video editing, motion graphics, color grading, Adobe Premiere, After Effects, DaVinci Resolve, video production">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563eb",
+                        secondary: "#7c3aed",
+                        accent: "#f59e0b",
+                        dark: "#1e293b",
+                        light: "#f8fafc"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'heading': ['Montserrat', 'sans-serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.3s ease-out'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .video-thumbnail {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .video-thumbnail:hover .play-overlay {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        .play-overlay {
+            transition: all 0.3s ease;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .skill-bar {
+            transition: width 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-sans bg-light text-dark min-h-screen">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 gradient-bg rounded-full flex items-center justify-center">
+                        <i class="fas fa-video text-white text-lg"></i>
+                    </div>
+                    <span class="font-heading text-xl font-bold text-dark">Alex Morgan</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-600 hover:text-primary font-medium transition-colors duration-200">Home</a>
+                    <a href="#portfolio" class="nav-link text-gray-600 hover:text-primary font-medium transition-colors duration-200">Portfolio</a>
+                    <a href="#services" class="nav-link text-gray-600 hover:text-primary font-medium transition-colors duration-200">Services</a>
+                    <a href="#skills" class="nav-link text-gray-600 hover:text-primary font-medium transition-colors duration-200">Skills</a>
+                    <a href="#contact" class="nav-link text-gray-600 hover:text-primary font-medium transition-colors duration-200">Contact</a>
+                </div>
+                
+                <button class="md:hidden text-gray-600 hover:text-primary">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center animate-fade-in">
+                <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                    Crafting Stories Through <span class="text-accent">Motion</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-gray-100">
+                    Professional Video Editor specializing in cinematic storytelling, motion graphics, and color grading for impactful visual narratives.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-primary font-semibold py-3 px-8 rounded-lg hover:bg-gray-100 transition-all duration-300 transform hover:-translate-y-1 shadow-lg">
+                        View My Work
+                    </button>
+                    <button class="bg-transparent border-2 border-white text-white font-semibold py-3 px-8 rounded-lg hover:bg-white/10 transition-all duration-300">
+                        Get In Touch
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">A showcase of my recent video editing work across different genres and styles</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 animate-slide-up">
+                    <div class="video-thumbnail relative">
+                        <img src="https://picsum.photos/600/400?random=1" alt="Commercial advertisement video project" class="w-full h-64 object-cover" loading="lazy">
+                        <div class="play-overlay absolute inset-0 bg-black/40 flex items-center justify-center opacity-0">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-primary text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            Commercial
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold mb-2">Tech Startup Promo</h3>
+                        <p class="text-gray-600 mb-4">Dynamic promotional video for a tech startup launch, featuring motion graphics and energetic pacing.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">Adobe Premiere Pro • After Effects</span>
+                            <span class="text-primary font-medium">2:30 min</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 animate-slide-up">
+                    <div class="video-thumbnail relative">
+                        <img src="https://picsum.photos/600/400?random=2" alt="Documentary film project" class="w-full h-64 object-cover" loading="lazy">
+                        <div class="play-overlay absolute inset-0 bg-black/40 flex items-center justify-center opacity-0">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-secondary text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            Documentary
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold mb-2">Urban Explorers</h3>
+                        <p class="text-gray-600 mb-4">Feature-length documentary exploring urban culture with cinematic color grading and narrative pacing.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">DaVinci Resolve • Final Cut Pro</span>
+                            <span class="text-primary font-medium">45:00 min</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 animate-slide-up">
+                    <div class="video-thumbnail relative">
+                        <img src="https://picsum.photos/600/400?random=3" alt="Corporate training video project" class="w-full h-64 object-cover" loading="lazy">
+                        <div class="play-overlay absolute inset-0 bg-black/40 flex items-center justify-center opacity-0">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-accent text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            Corporate
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold mb-2">Corporate Training Series</h3>
+                        <p class="text-gray-600 mb-4">Multi-part training series with animated graphics, clear messaging, and professional pacing.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">Premiere Pro • Illustrator</span>
+                            <span class="text-primary font-medium">8 episodes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="bg-primary text-white font-semibold py-3 px-8 rounded-lg hover:bg-blue-700 transition-all duration-300 transform hover:-translate-y-1 shadow-lg">
+                    View Full Portfolio
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">My Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive video editing solutions tailored to your project needs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-14 h-14 gradient-bg rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-film text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Video Editing</h3>
+                    <p class="text-gray-600">Professional editing for commercials, documentaries, corporate videos, and social media content.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-14 h-14 gradient-bg rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-palette text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Color Grading</h3>
+                    <p class="text-gray-600">Cinematic color correction and grading to enhance mood and visual storytelling.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-14 h-14 gradient-bg rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-bezier-curve text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Motion Graphics</h3>
+                    <p class="text-gray-600">Dynamic animations, titles, and visual effects to make your content stand out.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-14 h-14 gradient-bg rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-music text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Sound Design</h3>
+                    <p class="text-gray-600">Audio mixing, sound effects, and music synchronization for complete audio-visual experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Technical Expertise</h2>
+                    <p class="text-gray-600 mb-8">Proficient in industry-standard software with years of hands-on experience across various video editing platforms and techniques.</p>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Adobe Premiere Pro</span>
+                                <span class="text-primary font-semibold">95%</span>
+                            </div>
+                            <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary skill-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Adobe After Effects</span>
+                                <span class="text-primary font-semibold">90%</span>
+                            </div>
+                            <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary skill-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">DaVinci Resolve</span>
+                                <span class="text-primary font-semibold">88%</span>
+                            </div>
+                            <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary skill-bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Final Cut Pro</span>
+                                <span class="text-primary font-semibold">85%</span>
+                            </div>
+                            <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary skill-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <img src="https://picsum.photos/600/400?random=4" alt="Video editing workstation setup" class="w-full rounded-xl shadow-lg" loading="lazy">
+                    <div class="mt-6 p-6 bg-gray-50 rounded-xl">
+                        <h3 class="font-heading text-xl font-bold mb-4">Workflow & Process</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                <span>Initial consultation and project analysis</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                <span>Storyboarding and timeline planning</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                <span>Rough cut assembly and pacing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                <span>Fine editing and transitions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                <span>Color grading and audio mixing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                <span>Final review and delivery in required formats</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 gradient-bg text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Let's Create Something Amazing</h2>
+                    <p class="text-gray-100 text-lg">Have a project in mind? Get in touch for a free consultation and quote.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold mb-2">Email</h3>
+                        <p class="text-gray-200">alex@videoportfolio.com</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-phone text-xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold mb-2">Phone</h3>
+                        <p class="text-gray-200">+1 (555) 123-4567</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-map-marker-alt text-xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold mb-2">Location</h3>
+                        <p class="text-gray-200">Los Angeles, CA</p>
+                    </div>
+                </div>
+                
+                <form class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-gray-200 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-white/50 focus:border-transparent" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-gray-200 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-white/50 focus:border-transparent" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="block text-gray-200 mb-2">Project Type</label>
+                        <select class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white focus:outline-none focus:ring-2 focus:ring-white/50 focus:border-transparent">
+                            <option value="" class="text-dark">Select project type</option>
+                            <option value="commercial" class="text-dark">Commercial/Advertisement</option>
+                            <option value="documentary" class="text-dark">Documentary</option>
+                            <option value="corporate" class="text-dark">Corporate Video</option>
+                            <option value="social" class="text-dark">Social Media Content</option>
+                            <option value="other" class="text-dark">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="block text-gray-200 mb-2">Message</label>
+                        <textarea rows="5" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-white/50 focus:border-transparent" placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-white text-primary font-semibold py-3 px-8 rounded-lg hover:bg-gray-100 transition-all duration-300 transform hover:-translate-y-1">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 gradient-bg rounded-full flex items-center justify-center">
+                            <i class="fas fa-video text-white text-lg"></i>
+                        </div>
+                        <span class="font-heading text-xl font-bold">Alex Morgan</span>
+                    </div>
+                    <p class="text-gray-400">Professional Video Editor & Motion Designer</p>
+                </div>
+                
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <i class="fab fa-youtube text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <i class="fab fa-vimeo-v text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400">© 2024 Alex Morgan Video Editing. All rights reserved.</p>
+                    <p class="text-gray-500 text-sm mt-2">Crafting visual stories since 2015</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Define data at the beginning
+        const portfolioItems = [
+            {
+                "id": 1,
+                "title": "Tech Startup Promo",
+                "category": "Commercial",
+                "description": "Dynamic promotional video for a tech startup launch",
+                "duration": "2:30 min",
+                "tools": "Adobe Premiere Pro • After Effects",
+                "image": "https://picsum.photos/600/400?random=1"
+            },
+            {
+                "id": 2,
+                "title": "Urban Explorers",
+                "category": "Documentary",
+                "description": "Feature-length documentary exploring urban culture",
+                "duration": "45:00 min",
+                "tools": "DaVinci Resolve • Final Cut Pro",
+                "image": "https://picsum.photos/600/400?random=2"
+            },
+            {
+                "id": 3,
+                "title": "Corporate Training Series",
+                "category": "Corporate",
+                "description": "Multi-part training series with animated graphics",
+                "duration": "8 episodes",
+                "tools": "Premiere Pro • Illustrator",
+                "image": "https://picsum.photos/600/400?random=3"
+            }
+        ];
+
+        const services = [
+            {
+                "id": 1,
+                "title": "Video Editing",
+                "description": "Professional editing for commercials, documentaries, corporate videos, and social media content.",
+                "icon": "film"
+            },
+            {
+                "id": 2,
+                "title": "Color Grading",
+                "description": "Cinematic color correction and grading to enhance mood and visual storytelling.",
+                "icon": "palette"
+            },
+            {
+                "id": 3,
+                "title": "Motion Graphics",
+                "description": "Dynamic animations, titles, and visual effects to make your content stand out.",
+                "icon": "bezier-curve"
+            },
+            {
+                "id": 4,
+                "title": "Sound Design",
+                "description": "Audio mixing, sound effects, and music synchronization for complete audio-visual experience.",
+                "icon": "music"
+            }
+        ];
+
+        const skills = [
+            { "name": "Adobe Premiere Pro", "percentage": 95 },
+            { "name": "Adobe After Effects", "percentage": 90 },
+            { "name": "DaVinci Resolve", "percentage": 88 },
+            { "name": "Final Cut Pro", "percentage": 85 }
+        ];
+
+        // Navigation smooth scrolling
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scroll for navigation links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Animate skill bars on scroll
+            const observerOptions = {
+                threshold: 0.5
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const skillBars = entry.target.querySelectorAll('.skill-bar');
+                        skillBars.forEach(bar => {
+                            bar.style.width = bar.style.width;
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            const skillsSection = document.getElementById('skills');
+            if (skillsSection) {
+                observer.observe(skillsSection);
+            }
+
+            // Video thumbnail click handlers
+            document.querySelectorAll('.video-thumbnail').forEach(thumbnail => {
+                thumbnail.addEventListener('click', function() {
+                    const title = this.querySelector('h3').textContent;
+                    alert(`Playing: ${title}\n\nThis would open a video player in a real implementation.`);
+                });
+            });
+
+            // Form submission
+            const contactForm = document.querySelector('form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const name = this.querySelector('input[type="text"]').value;
+                    const email = this.querySelector('input[type="email"]').value;
+                    const projectType = this.querySelector('select').value;
+                    const message = this.querySelector('textarea').value;
+                    
+                    if (name && email && projectType && message) {
+                        alert(`Thank you, ${name}! Your message has been sent. I'll get back to you within 24 hours.`);
+                        this.reset();
+                    } else {
+                        alert('Please fill in all fields before submitting.');
+                    }
+                });
+            }
+
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('button.md\\:hidden');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    const navMenu = document.querySelector('.hidden.md\\:flex');
+                    if (navMenu) {
+                        navMenu.classList.toggle('hidden');
+                        navMenu.classList.toggle('flex');
+                        navMenu.classList.toggle('flex-col');
+                        navMenu.classList.toggle('absolute');
+                        navMenu.classList.toggle('top-16');
+                        navMenu.classList.toggle('left-0');
+                        navMenu.classList.toggle('right-0');
+                        navMenu.classList.toggle('bg-white');
+                        navMenu.classList.toggle('p-4');
+                        navMenu.classList.toggle('shadow-lg');
+                        navMenu.classList.toggle('space-y-4');
+                    }
+                });
+            }
+
+            // Animate elements on scroll
+            const animateOnScroll = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.animate-slide-up').forEach(el => {
+                animateOnScroll.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
